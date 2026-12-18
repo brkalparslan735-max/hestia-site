@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Hestia — Διαγραφή λογαριασμού και δεδομένων</title>
+<meta name="description" content="Πώς να διαγράψεις τον λογαριασμό σου στην Hestia και τα δεδομένα σου.">
+<link rel="alternate" hreflang="tr" href="../delete-account.html">
+<link rel="alternate" hreflang="en" href="../en/delete-account.html">
+<link rel="alternate" hreflang="el" href="delete-account.html">
+<style>
+:root{--bg:#FFF5F9;--surface:#FFFFFF;--text:#2D1B33;--muted:#6E5272;--primary:#D61F74;--soft:#FFE3EF;--border:#F6D3E2}
+@media (prefers-color-scheme:dark){:root{--bg:#1A1020;--surface:#26182D;--text:#FBEFF7;--muted:#C7A9C9;--primary:#FF6FAE;--soft:#3A1C2D;--border:#3D2A47}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:20px 18px 56px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--border)}
+.brand{font-weight:800;font-size:20px;color:var(--primary);text-decoration:none}
+nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+nav a{color:var(--muted);text-decoration:none}
+nav a[aria-current=page]{color:var(--primary);font-weight:700}
+nav a.lang{border:1px solid var(--border);border-radius:999px;padding:0 10px}
+h1{font-size:28px;line-height:1.25;margin:28px 0 6px}
+h2{font-size:20px;line-height:1.3;margin:34px 0 8px}
+h3{font-size:17px;margin:22px 0 6px}
+p,li{overflow-wrap:anywhere}
+a{color:var(--primary)}
+.muted{color:var(--muted)}
+.lead{font-size:17px;color:var(--muted);margin-top:0}
+.summary{background:var(--soft);border-radius:16px;padding:14px 20px;margin:20px 0}
+.summary ul{margin:6px 0}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:6px 20px;margin:14px 0}
+.table-wrap{overflow-x:auto;margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:520px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--border);vertical-align:top}
+th{color:var(--muted);font-weight:600}
+details{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:10px 16px;margin:10px 0}
+details summary{cursor:pointer;font-weight:600}
+details[open] summary{margin-bottom:6px}
+ol,ul{padding-left:22px}
+.steps li{margin:4px 0}
+footer{margin-top:48px;color:var(--muted);font-size:14px;border-top:1px solid var(--border);padding-top:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand" href="index.html">Hestia</a>
+<nav aria-label="Σελίδες"><a href="index.html">Υποστήριξη</a> <a href="privacy.html">Απόρρητο</a> <a href="delete-account.html" aria-current="page">Διαγραφή λογαριασμού</a> <a class="lang" href="../delete-account.html" hreflang="tr" lang="tr">Türkçe</a> <a class="lang" href="../en/delete-account.html" hreflang="en" lang="en">English</a></nav>
+</header>
+<main>
+<h1>Διαγραφή λογαριασμού και δεδομένων</h1>
+<p class="lead">Μπορείς να διαγράψεις οριστικά τον λογαριασμό σου στην Hestia και όλα τα δεδομένα σου στο cloud, οποιαδήποτε στιγμή.</p>
+
+<h2>Μέσα από την Εφαρμογή (προτείνεται, άμεσα)</h2>
+<ol class="steps">
+<li>Άνοιξε την Hestia και πήγαινε στην καρτέλα <strong>Κουμπαράς</strong>.</li>
+<li>Πάτησε το εικονίδιο χρήστη πάνω δεξιά (<strong>Ο λογαριασμός μου</strong>). (Ή: <strong>Ρυθμίσεις</strong> → η κάρτα λογαριασμού στην κορυφή.)</li>
+<li>Πάτησε <strong>Διαγραφή λογαριασμού</strong> στο κάτω μέρος.</li>
+<li>Γράψε το όνομα χρήστη σου για επιβεβαίωση και πάτησε <strong>Οριστική διαγραφή λογαριασμού</strong>.</li>
+<li>Επιβεβαίωσε άλλη μία φορά στο τελικό παράθυρο.</li>
+</ol>
+<p>Η διαγραφή χρειάζεται σύνδεση στο ίντερνετ και γίνεται αμέσως.</p>
+
+<h2>Μέσω email</h2>
+<p>Αν δεν έχεις πρόσβαση στην Εφαρμογή, στείλε email στο <a href="mailto:hestia.piggybank@gmail.com?subject=%CE%91%CE%AF%CF%84%CE%B7%CE%BC%CE%B1%20%CE%B4%CE%B9%CE%B1%CE%B3%CF%81%CE%B1%CF%86%CE%AE%CF%82%20%CE%BB%CE%BF%CE%B3%CE%B1%CF%81%CE%B9%CE%B1%CF%83%CE%BC%CE%BF%CF%8D">hestia.piggybank@gmail.com</a> <strong>από τη διεύθυνση email που είναι καταχωρισμένη στον λογαριασμό σου</strong>, με θέμα «Αίτημα διαγραφής λογαριασμού», και γράψε το όνομα χρήστη σου. Αν συνδέθηκες με Apple και δεν έχουμε διεύθυνση email σου, αρκεί το όνομα χρήστη. Μπορεί να σου ζητήσουμε πρόσθετες πληροφορίες για να επαληθεύσουμε την ταυτότητά σου. Ολοκληρώνουμε τα αιτήματα το αργότερο εντός 30 ημερών και σε ενημερώνουμε.</p>
+
+<h2>Τι διαγράφεται</h2>
+<ul>
+<li>Ο λογαριασμός και τα στοιχεία σύνδεσής σου (διεύθυνση email, αναγνωριστικά σύνδεσης Apple/Google).</li>
+<li>Το προφίλ σου: όνομα χρήστη, ημερομηνία γέννησης και προτίμηση γλώσσας.</li>
+<li>Ολόκληρο το αντίγραφο ασφαλείας σου στο cloud: ιστορικό υπολογισμών, ντουλάπα, κουμπαράς, στόχοι, καθημερινές απαντήσεις, σήματα και ρυθμίσεις.</li>
+<li>Τα δεδομένα του λογαριασμού σε αυτό το κινητό.</li>
+</ul>
+
+<h2>Τι παραμένει</h2>
+<ul>
+<li><strong>Η συνδρομή σου:</strong> η διαγραφή του λογαριασμού σου <strong>δεν ακυρώνει</strong> τη συνδρομή σου. Για να σταματήσουν οι χρεώσεις, ακύρωσέ την ξεχωριστά: στο iPhone σου, πήγαινε στις <strong>Ρυθμίσεις</strong> → το όνομά σου → <strong>Συνδρομές</strong> → <strong>Hestia Pro</strong> → <strong>Ακύρωση συνδρομής</strong>.</li>
+<li><strong>Τα αρχεία της Apple:</strong> η Apple διατηρεί το ιστορικό αγορών σου σύμφωνα με τη δική της πολιτική.</li>
+<li><strong>Αρχείο στον πάροχο συνδρομών:</strong> το αρχείο με το ιστορικό της συνδρομής σου στη RevenueCat δεν διαγράφεται αυτόματα μαζί με τον λογαριασμό σου. Αν θέλεις να διαγραφεί, στείλε μας email και θα το διαγράψουμε εντός 30 ημερών.</li>
+<li><strong>Οι φωτογραφίες στο κινητό σου:</strong> οι φωτογραφίες των κομματιών υπάρχουν μόνο στο κινητό σου και αφαιρούνται όταν διαγράψεις την Εφαρμογή.</li>
+<li><strong>Νομικές υποχρεώσεις:</strong> τα περιορισμένα αρχεία που υποχρεούμαστε από τον νόμο να διατηρούμε φυλάσσονται για το απαιτούμενο διάστημα.</li>
+<li><strong>Αντίγραφα ασφαλείας:</strong> τυχόν αντίγραφα στα αντίγραφα ασφαλείας του συστήματος διαγράφονται το αργότερο εντός 30 ημερών.</li>
+</ul>
+
+<h2>Αν δεν έχεις λογαριασμό</h2>
+<p>Αν χρησιμοποίησες την Εφαρμογή χωρίς λογαριασμό, οι υπολογισμοί, η ντουλάπα και ο κουμπαράς σου δεν βρίσκονται στους διακομιστές μας. Βρίσκονται όλα στο κινητό σου. Αν θέλεις να διαγραφεί το αρχείο συνδρομής που συνδέεται με το τυχαίο αναγνωριστικό σου, στείλε μας email. Αν διαγράψεις την Εφαρμογή από το κινητό σου, διαγράφονται όλα. (Αν το κινητό σου έχει αντίγραφο ασφαλείας iCloud, αυτό διέπεται από τους όρους της Apple.)</p>
+
+<p class="muted">Λεπτομέρειες: <a href="privacy.html">Πολιτική απορρήτου</a></p>
+</main>
+<footer>
+<p>Η Hestia είναι εφαρμογή χιούμορ και δεν παρέχει οικονομικές συμβουλές. Αυτός ο ιστότοπος δεν χρησιμοποιεί cookies, εργαλεία ανάλυσης ή διαφημίσεις.<br>
+<a href="mailto:hestia.piggybank@gmail.com">hestia.piggybank@gmail.com</a></p>
+</footer>
+</div>
+</body>
+</html>
